@@ -1,0 +1,5 @@
+patch:
+  translator/enable_completion: true  #打開逐碼提示碼
+  "switches/@0/reset": 1  #ascii_mode
+  "switches/@2/reset": 1  #反查開關 (0為關閉，1為開啟)
+  menu/page_size: 10
