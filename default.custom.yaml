@@ -15,8 +15,8 @@ patch:
       Control_L: noop
       Control_R: commit_code
       Eisu_toggle: noop
-      Shift_L: noop
-      Shift_R: noop
+      Shift_L: commit_code
+      Shift_R: commit_code
   schema_list:
     - schema: liur
     - schema: luna_pinyin
